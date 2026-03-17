@@ -49,7 +49,7 @@ const Navbar = () => {
             </button>
           </ul>
         </div>
-        <a className="text-2xl font-bold">CS— Ticket Systems</a>
+        <a className="lg:text-2xl font-bold">CS— Ticket Systems</a>
       </div>
       <div className="hidden lg:flex items-center gap-6">
         <ul className="menu menu-horizontal px-1 font-medium">
