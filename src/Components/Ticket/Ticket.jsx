@@ -1,38 +1,58 @@
 import React from "react";
 
 const Ticket = ({ ticket }) => {
-  const {id, title, description, customer, priority, status, createdAt } = ticket;
+  const { id, title, description, customer, priority, status, createdAt } =
+    ticket;
 
-//   const handleStatus = (id) =>{
+  //   const handleStatus = (id) =>{
 
-//   }
+  //   }
 
   return (
-    <div>
+
       <div className="">
-        <div className="card w-96 bg-base-100 card-xs shadow-sm">
+        <div className="card bg-base-100 card-xs shadow-sm">
           <div className="card-body">
+            {/* Title Ans Status */}
             <div className="flex items-center justify-between">
-                <h2 className="card-title">X{title}</h2>
-                <div className={`flex items-center gap-2 px-2 py-1 rounded-xl ${status ==='Open' ? 'bg-green-200 text-green-600' : 'bg-yellow-200 text-yellow-600'}`}>
-                    <div className={`w-3 h-3 rounded-full ${
-                    status === 'Open' ? 'bg-green-500' : 'bg-yellow-500'
-                }`}>
-                </div>
-                    <p>{status}</p>
-                </div>
+              <h2 className="card-title">X{title}</h2>
+              <div
+                className={`flex items-center gap-2 px-2 py-1 rounded-xl ${status === "Open" ? "bg-green-200 text-green-600" : "bg-yellow-200 text-yellow-600"}`}
+              >
+                <div
+                  className={`w-3 h-3 rounded-full ${
+                    status === "Open" ? "bg-green-500" : "bg-yellow-500"
+                  }`}
+                ></div>
+                <p>{status}</p>
+              </div>
             </div>
+            {/* Description */}
             <div>
-                <p>{description}</p>
+              <p>{description}</p>
             </div>
-            
-            <div className="justify-end card-actions">
-              <button className="btn btn-primary">Buy Now</button>
+            {/* Name, Priority and CreateAd */}
+            <div className="flex items-center justify-between mt-3">
+              <div
+                className={`${
+                  priority === "High Priority"
+                    ? "text-red-500"
+                    : priority === "Medium Priority"
+                      ? "text-yellow-500"
+                      : "text-green-500"
+                }`}
+              >
+                <p>{priority}</p>
+              </div>
+              <div className="flex items-center gap-2">
+                    <h2 className="lg:text-sm font-medium">{customer}</h2>
+                    <p className="flex items-center gap-1"><i class="fa-regular fa-calendar"></i>{createdAt}</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
+
   );
 };
 

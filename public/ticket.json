@@ -4,7 +4,7 @@
     "title": "Login issue",
     "description": "User unable to login with correct credentials. The system shows an authentication error despite valid input.",
     "customer": "John Doe",
-    "priority": "High",
+    "priority": "High Priority",
     "status": "Open",
     "createdAt": "2026-03-15"
   },
@@ -13,7 +13,7 @@
     "title": "Payment failed",
     "description": "Transaction failed during checkout process. User reports multiple attempts but payment is not completing.",
     "customer": "Sarah Khan",
-    "priority": "High",
+    "priority": "High Priority",
     "status": "In Progress",
     "createdAt": "2026-03-14"
   },
@@ -22,7 +22,7 @@
     "title": "Page not loading",
     "description": "Dashboard page takes too long to load. Sometimes it completely fails to render for the user.",
     "customer": "Michael Lee",
-    "priority": "Medium",
+    "priority": "Medium Priority",
     "status": "Open",
     "createdAt": "2026-03-13"
   },
@@ -31,7 +31,7 @@
     "title": "Bug in registration form",
     "description": "Form validation not working properly. Users can submit incomplete or invalid information.",
     "customer": "Ayesha Rahman",
-    "priority": "Low",
+    "priority": "Low Priority",
     "status": "Open",
     "createdAt": "2026-03-12"
   },
@@ -40,7 +40,7 @@
     "title": "Email not received",
     "description": "User not receiving verification email. Even after multiple retries, inbox remains empty.",
     "customer": "David Smith",
-    "priority": "High",
+    "priority": "High Priority",
     "status": "Open",
     "createdAt": "2026-03-11"
   },
@@ -49,7 +49,7 @@
     "title": "Profile update error",
     "description": "Unable to update user profile details. Changes are not saved after submission.",
     "customer": "Nusrat Jahan",
-    "priority": "Medium",
+    "priority": "Medium Priority",
     "status": "In Progress",
     "createdAt": "2026-03-10"
   },
@@ -58,7 +58,7 @@
     "title": "Slow performance",
     "description": "App performance is very slow on mobile devices. Users experience lag while navigating.",
     "customer": "Tanvir Hasan",
-    "priority": "Medium",
+    "priority": "Medium Priority",
     "status": "Open",
     "createdAt": "2026-03-09"
   },
@@ -67,7 +67,7 @@
     "title": "Crash on startup",
     "description": "App crashes immediately after launch. This issue occurs mostly on older devices.",
     "customer": "Emily Brown",
-    "priority": "High",
+    "priority": "High Priority",
     "status": "In Progress",
     "createdAt": "2026-03-08"
   },
@@ -76,7 +76,7 @@
     "title": "UI alignment issue",
     "description": "Elements are misaligned on homepage. Layout breaks on smaller screen sizes.",
     "customer": "Rahim Uddin",
-    "priority": "Low",
+    "priority": "Low Priority",
     "status": "In Progress",
     "createdAt": "2026-03-07"
   },
@@ -85,7 +85,7 @@
     "title": "Notification not working",
     "description": "Push notifications are not received by users. Even after enabling permissions, alerts fail.",
     "customer": "Fatima Noor",
-    "priority": "Medium",
+    "priority": "Medium Priority",
     "status": "Open",
     "createdAt": "2026-03-06"
   },
@@ -94,7 +94,7 @@
     "title": "Search function error",
     "description": "Search results are not accurate. Users often get irrelevant or missing results.",
     "customer": "Ali Ahmed",
-    "priority": "Low",
+    "priority": "Low Priority",
     "status": "In Progress",
     "createdAt": "2026-03-05"
   },
@@ -103,7 +103,7 @@
     "title": "Logout issue",
     "description": "User stays logged in even after clicking logout. Session does not properly terminate.",
     "customer": "Sadia Islam",
-    "priority": "High",
+    "priority": "High Priority",
     "status": "Open",
     "createdAt": "2026-03-04"
   }
