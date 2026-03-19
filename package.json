@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy:surge": "npm run build && copyfiles dist/index.html dist/200.html && surge dist https://cs-ticket-systems-11425346.surge.sh"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.1",
@@ -22,6 +23,7 @@
     "@types/react": "^19.1.13",
     "@types/react-dom": "^19.1.9",
     "@vitejs/plugin-react": "^5.0.3",
+    "copyfiles": "^2.4.1",
     "eslint": "^9.36.0",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",

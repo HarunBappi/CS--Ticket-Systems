@@ -2,8 +2,9 @@ import React from 'react';
 
 const Footer = () => {
     return (
-        <div className='flex flex-col lg:flex-row w-11/12 mx-auto gap-10 py-5'>
-            {/* Company Name & Title */}
+        <div className='flex flex-col w-11/12 mx-auto gap-10 py-5'>
+           <div className='flex flex-col lg:flex-row gap-10 py-5'>
+                 {/* Company Name & Title */}
             <div className='flex-1 space-y-3'>
                 <h1 className='text-2xl font-bold'>CS— Ticket Systems</h1>
                 <p className='text-[10px] text-gray-400'>Streamline your support with CS— Ticket Systems, a powerful solution to manage customer requests faster, smarter, and more efficiently. Keep all your queries organized in one place and ensure a smooth, stress-free workflow from start to resolution.</p>
@@ -45,6 +46,12 @@ const Footer = () => {
                     <li className='flex items-center gap-2'><i className="fa-solid fa-envelope bg-white p-2 rounded-full text-black"></i><p className='text-xs'>@CS— Ticket Systems</p></li>
                 </ul>
             </div>
+           </div>
+
+           {/* copyRight */}
+           <div className='border-t border-gray-600 text-center text-xs py-2'>
+                <p>&copy;  2025 CS — Ticket System. All rights reserved.</p>
+           </div>
         </div>
     );
 };
