@@ -1,7 +1,7 @@
 import React from "react";
 import banner1 from '../../assets/logo.png'
 
-const Banner = () => {
+const Banner = ({taskStatus, resolved}) => {
   return (
     <div className="w-10/12 mx-auto flex flex-col lg:flex-row justify-between pt-10 gap-7 pb-6">
         {/* Progress */}
@@ -13,7 +13,7 @@ const Banner = () => {
          from-[#632EE3]/95 to-[#9F62F2]/95 rounded-lg"></div>
         <div className="relative flex flex-col items-center justify-center text-white z-10 h-full gap-3 text-3xl font-bold">
             <h1>In Progress</h1>
-            <p>0</p>
+            <p>{taskStatus}</p>
         </div>
       </div>
       {/* Resolved */}
@@ -25,7 +25,7 @@ const Banner = () => {
          from-[#54CF68]/95 to-[#00827A]/95 rounded-lg"></div>
         <div className="relative flex flex-col items-center justify-center text-white z-10 h-full text-3xl font-bold">
             <h1>Resolved</h1>
-            <p>0</p>
+            <p>{resolved}</p>
         </div>
       </div>
     </div>
