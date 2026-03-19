@@ -39,10 +39,10 @@ const Footer = () => {
             <div className='space-y-3'>
                 <h2 className='text-2xl font-bold'>Social Links</h2>
                 <ul className='space-y-2 text-sm text-gray-400'>
-                    <li className='flex items-center gap-2'><i class="fa-brands fa-x-twitter bg-white p-2 rounded-full text-black"></i><p>@CS— Ticket Systems</p></li>
-                    <li className='flex items-center gap-2'><i class="fa-brands fa-linkedin-in bg-white p-2 rounded-full text-black"></i><p>@CS— Ticket Systems</p></li>
-                    <li className='flex items-center gap-2'><i class="fa-brands fa-facebook-f bg-white p-2 rounded-full text-black"></i><p>@CS— Ticket Systems</p></li>
-                    <li className='flex items-center gap-2'><i class="fa-solid fa-envelope bg-white p-2 rounded-full text-black"></i><p>@CS— Ticket Systems</p></li>
+                    <li className='flex items-center gap-2'><i className="fa-brands fa-x-twitter bg-white p-2 rounded-full text-black"></i><p>@CS— Ticket Systems</p></li>
+                    <li className='flex items-center gap-2'><i className="fa-brands fa-linkedin-in bg-white p-2 rounded-full text-black"></i><p>@CS— Ticket Systems</p></li>
+                    <li className='flex items-center gap-2'><i className="fa-brands fa-facebook-f bg-white p-2 rounded-full text-black"></i><p>@CS— Ticket Systems</p></li>
+                    <li className='flex items-center gap-2'><i className="fa-solid fa-envelope bg-white p-2 rounded-full text-black"></i><p>@CS— Ticket Systems</p></li>
                 </ul>
             </div>
         </div>

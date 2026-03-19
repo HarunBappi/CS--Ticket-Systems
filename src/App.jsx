@@ -1,25 +1,42 @@
-import Banner from "./Components/Banner/Banner"
-import Footer from "./Components/Footer/Footer"
-import Navbar from "./Components/Navbar/Navbar"
-
+import { Suspense } from "react";
+import Banner from "./Components/Banner/Banner";
+import Footer from "./Components/Footer/Footer";
+import Navbar from "./Components/Navbar/Navbar";
+import Tickets from "./Components/Tickets/Tickets";
 
 function App() {
-
+  const ticketsPromise = fetch("ticket.json").then((res) => res.json());
 
   return (
     <>
-     {/* Navbar */}
-    <Navbar></Navbar>
-    <div className="bg-[#F5F5F5]">
-      {/* Banner */}
-    <Banner></Banner>
-    </div>
-    {/* Footer */}
-    <div  className='bg-[#000000] text-white'>
-      <Footer></Footer>
-    </div>
+      {/* Navbar */}
+      <Navbar></Navbar>
+      <div className="bg-[#F5F5F5]">
+        {/* Banner */}
+        <Banner></Banner>
+        {/* Tickets  */}
+        <div className="w-10/12 mx-auto">
+          <Suspense
+          fallback={
+            <p>
+              <span className="loading loading-ring loading-xs"></span>
+              <span className="loading loading-ring loading-sm"></span>
+              <span className="loading loading-ring loading-md"></span>
+              <span className="loading loading-ring loading-lg"></span>
+              <span className="loading loading-ring loading-xl"></span>
+            </p>
+          }
+        >
+          <Tickets ticketsPromise={ticketsPromise}></Tickets>
+        </Suspense>
+        </div>
+      </div>
+      {/* Footer */}
+      <div className="bg-[#000000] text-white">
+        <Footer></Footer>
+      </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

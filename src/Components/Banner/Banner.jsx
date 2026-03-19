@@ -3,7 +3,7 @@ import banner1 from '../../assets/logo.png'
 
 const Banner = () => {
   return (
-    <div className="w-10/12 mx-auto flex flex-col lg:flex-row justify-between pt-10 gap-7 h-screen pb-6">
+    <div className="w-10/12 mx-auto flex flex-col lg:flex-row justify-between pt-10 gap-7 pb-6">
         {/* Progress */}
       <div
         className="relative bg-cover bg-center w-full h-48 rounded-lg"

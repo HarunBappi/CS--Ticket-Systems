@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Login issue",
+    "description": "User unable to login with correct credentials. The system shows an authentication error despite valid input.",
+    "customer": "John Doe",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": 2,
+    "title": "Payment failed",
+    "description": "Transaction failed during checkout process. User reports multiple attempts but payment is not completing.",
+    "customer": "Sarah Khan",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2026-03-14"
+  },
+  {
+    "id": 3,
+    "title": "Page not loading",
+    "description": "Dashboard page takes too long to load. Sometimes it completely fails to render for the user.",
+    "customer": "Michael Lee",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2026-03-13"
+  },
+  {
+    "id": 4,
+    "title": "Bug in registration form",
+    "description": "Form validation not working properly. Users can submit incomplete or invalid information.",
+    "customer": "Ayesha Rahman",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2026-03-12"
+  },
+  {
+    "id": 5,
+    "title": "Email not received",
+    "description": "User not receiving verification email. Even after multiple retries, inbox remains empty.",
+    "customer": "David Smith",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-03-11"
+  },
+  {
+    "id": 6,
+    "title": "Profile update error",
+    "description": "Unable to update user profile details. Changes are not saved after submission.",
+    "customer": "Nusrat Jahan",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2026-03-10"
+  },
+  {
+    "id": 7,
+    "title": "Slow performance",
+    "description": "App performance is very slow on mobile devices. Users experience lag while navigating.",
+    "customer": "Tanvir Hasan",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2026-03-09"
+  },
+  {
+    "id": 8,
+    "title": "Crash on startup",
+    "description": "App crashes immediately after launch. This issue occurs mostly on older devices.",
+    "customer": "Emily Brown",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2026-03-08"
+  },
+  {
+    "id": 9,
+    "title": "UI alignment issue",
+    "description": "Elements are misaligned on homepage. Layout breaks on smaller screen sizes.",
+    "customer": "Rahim Uddin",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "2026-03-07"
+  },
+  {
+    "id": 10,
+    "title": "Notification not working",
+    "description": "Push notifications are not received by users. Even after enabling permissions, alerts fail.",
+    "customer": "Fatima Noor",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2026-03-06"
+  },
+  {
+    "id": 11,
+    "title": "Search function error",
+    "description": "Search results are not accurate. Users often get irrelevant or missing results.",
+    "customer": "Ali Ahmed",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "2026-03-05"
+  },
+  {
+    "id": 12,
+    "title": "Logout issue",
+    "description": "User stays logged in even after clicking logout. Session does not properly terminate.",
+    "customer": "Sadia Islam",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-03-04"
+  }
+]
