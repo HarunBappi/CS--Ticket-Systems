@@ -1,9 +1,16 @@
 import React from "react";
 
 const Ticket = ({ ticket, handleTickets }) => {
-  const {title, description, customer, priority, status, createdAt } = ticket;
+  const { title, description, customer, priority, status, createdAt } = ticket;
   return (
-    <div className="" onClick={() => handleTickets(ticket)}>
+   <div>
+     <div
+      className=""
+      onClick={(e) => {
+        e.preventDefault();
+        handleTickets(ticket);
+      }}
+    >
       <div className="card bg-base-100 card-xs shadow-sm">
         <div className="card-body">
           {/* Title Ans Status */}
@@ -48,6 +55,7 @@ const Ticket = ({ ticket, handleTickets }) => {
         </div>
       </div>
     </div>
+   </div>
   );
 };
 

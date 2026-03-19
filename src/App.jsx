@@ -1,21 +1,24 @@
-import { Suspense, useState } from "react";
+import { Suspense, useMemo, useState } from "react";
 import Banner from "./Components/Banner/Banner";
 import Footer from "./Components/Footer/Footer";
 import Navbar from "./Components/Navbar/Navbar";
 import Tickets from "./Components/Tickets/Tickets";
 
 function App() {
-  const ticketsPromise = fetch("ticket.json").then((res) => res.json());
-  const [tsakStatus, setTaskStatus] = useState([]);
+  const ticketsPromise = useMemo(()=>fetch("ticket.json").then((res) => res.json()), [])
+  const [taskStatus, setTaskStatus] = useState([]);
   const [resolved, setResolved] = useState([]);
 
   const handleTickets = (ticket) => {
-    const newTicketStatus = [...tsakStatus, ticket];
-    setTaskStatus(newTicketStatus);
+    const exitsTicket = taskStatus.find(task => task.id === ticket.id)
+    if(!exitsTicket){
+      const newTicketStatus = [...taskStatus, ticket];
+      setTaskStatus(newTicketStatus);
+    }
   };
 
   const handleCompleteTask = (ticket)=>{
-    const updateTask = tsakStatus.filter(task => task.id !== ticket.id)
+    const updateTask = taskStatus.filter(task => task.id !== ticket.id)
     setTaskStatus(updateTask)
 
     setResolved([...resolved, ticket])
@@ -27,7 +30,7 @@ function App() {
       <Navbar></Navbar>
       <div className="bg-[#F5F5F5]">
         {/* Banner */}
-        <Banner tsakStatus ={tsakStatus.length}
+        <Banner taskStatus ={taskStatus.length}
         resolved = {resolved.length}
         ></Banner>
         {/* Tickets  */}
@@ -47,7 +50,7 @@ function App() {
               ticketsPromise={ticketsPromise}
               handleTickets={handleTickets}
               handleCompleteTask={handleCompleteTask}
-              tsakStatus={tsakStatus}
+              taskStatus={taskStatus}
               resolved={resolved}
             ></Tickets>
           </Suspense>

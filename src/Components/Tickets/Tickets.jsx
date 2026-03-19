@@ -1,7 +1,7 @@
 import React, { use } from "react";
 import Ticket from "../Ticket/Ticket";
 
-const Tickets = ({ ticketsPromise, handleTickets, tsakStatus, handleCompleteTask, resolved }) => {
+const Tickets = ({ ticketsPromise, handleTickets, taskStatus, handleCompleteTask, resolved }) => {
   const tickets = use(ticketsPromise);
   return (
     <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 py-5">
@@ -22,10 +22,10 @@ const Tickets = ({ ticketsPromise, handleTickets, tsakStatus, handleCompleteTask
         <div className="space-y-1">
           <h3 className="text-xl font-semibold">Task Status</h3>
           <div>
-            {tsakStatus == 0
+            {taskStatus == 0
               ? <p className="text-[10px] text-gray-400">Select a ticket to add to Task Status</p>
               : <div className="flex flex-col gap-3">
-            {tsakStatus.map((ticket) => (
+            {taskStatus.map((ticket) => (
               
                 <div key={ticket.id} className="card bg-base-100 card-xs shadow-sm">
                 <div className="card-body">
