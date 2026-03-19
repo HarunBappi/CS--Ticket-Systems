@@ -6,7 +6,7 @@ const Tickets = ({ ticketsPromise, handleTickets, taskStatus, handleCompleteTask
   return (
     <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 py-5">
       <div className="col-span-3">
-        <h1 className="text-xl font-semibold">Coustomer Tickets</h1>
+        <h1 className="text-xl font-semibold mb-2">Coustomer Tickets</h1>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
           {tickets.filter(ticket => !resolved.find(t => t.id === ticket.id))
           .map((ticket) => (
@@ -21,7 +21,7 @@ const Tickets = ({ ticketsPromise, handleTickets, taskStatus, handleCompleteTask
       {/* Task and Resolved  */}
       <div className="space-y-2">
         <div className="space-y-1">
-          <h3 className="text-xl font-semibold">Task Status</h3>
+          <h3 className="text-xl font-semibold mb-2">Task Status</h3>
           <div>
             {taskStatus == 0
               ? <p className="text-[10px] text-gray-400">Select a ticket to add to Task Status</p>
