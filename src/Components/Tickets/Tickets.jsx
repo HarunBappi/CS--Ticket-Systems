@@ -8,7 +8,8 @@ const Tickets = ({ ticketsPromise, handleTickets, taskStatus, handleCompleteTask
       <div className="col-span-3">
         <h1 className="text-xl font-semibold">Coustomer Tickets</h1>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-          {tickets.map((ticket) => (
+          {tickets.filter(ticket => !resolved.find(t => t.id === ticket.id))
+          .map((ticket) => (
             <Ticket
               key={ticket.id}
               ticket={ticket}
